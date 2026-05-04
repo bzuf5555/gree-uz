@@ -1,0 +1,1 @@
+ALTER TABLE products ADD COLUMN currency TEXT DEFAULT 'UZS';
